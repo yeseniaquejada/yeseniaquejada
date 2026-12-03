@@ -5,7 +5,9 @@ Hola, soy **Yesenia Quejada Rojas**, **Desarrolladora de Software Full Stack** e
 
 Construyo sistemas institucionales para procesos **académicos, administrativos y financieros** que usan estudiantes, docentes y personal administrativo. Participo en todo el ciclo de desarrollo, desde el análisis de requerimientos hasta las pruebas, la integración de servicios y el mantenimiento, en equipos ágiles bajo **Scrum**.
 
-📍 Medellín, Colombia
+📍 Medellín, Colombia · 🟢 Abierta a nuevas oportunidades
+
+🌐 **Portafolio:** [portafolio-yesenia.runasp.net](http://portafolio-yesenia.runasp.net/)
 
 ---
 
@@ -22,6 +24,8 @@ Construyo sistemas institucionales para procesos **académicos, administrativos 
 ### Backend
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Web Forms](https://img.shields.io/badge/ASP.NET_Web_Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### Frontend
@@ -29,6 +33,7 @@ Construyo sistemas institucionales para procesos **académicos, administrativos 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Responsive Design](https://img.shields.io/badge/Responsive_Design-FF6F61?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Bases de datos
@@ -43,6 +48,30 @@ Construyo sistemas institucionales para procesos **académicos, administrativos 
 ### También he trabajado con
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+---
+
+## 📂 Proyectos
+
+### 🏫 SION – Sistemas web institucionales UNAC
+`ASP.NET Web Forms` `C#` `.NET Framework` `SQL Server` `JavaScript` `jQuery`
+
+Plataforma web institucional de la Corporación Universitaria Adventista, usada por estudiantes, docentes y personal administrativo. Dentro del equipo construí y mantengo de principio a fin estos módulos:
+- **Reporte SNIES / HECAA:** formularios de registro y validación por dependencia, exportación a las plantillas oficiales en Excel del Ministerio de Educación, cronograma de reportes y certificado de cumplimiento.
+- **Internacionalización:** movilidad entrante y saliente, convenios internacionales, notificaciones por correo y reportes de estudiantes extranjeros (SIRE).
+- **Planes de mejoramiento:** planes, acciones y actividades con responsables, permisos por usuario y seguimiento del avance.
+- **Plan estratégico:** matriz estratégica con exportación a Excel y gráficos de avance por eje, indicador y responsable.
+
+### 🍔 Sistema de inventario para comidas
+`ASP.NET Core MVC` `C#` `SQL Server` `Bootstrap` `JavaScript`
+
+Sistema administrativo para restaurantes: punto de venta, caja, pantalla de cocina, domicilios, inventario con kardex, recetas, reportes de ventas y ganancias, auditoría e impresión de tickets. Arquitectura en cuatro capas (entidad, datos, negocio y presentación) con procedimientos almacenados.
+
+### 🌐 Portafolio personal
+`ASP.NET Core MVC` `C#` `Bootstrap` `JavaScript`
+
+Mi sitio de portafolio, con la misma arquitectura en capas: proyectos filtrables por tecnología, formulario de contacto que guarda los mensajes, contenido en JSON y modo claro/oscuro.
+👉 [portafolio-yesenia.runasp.net](http://portafolio-yesenia.runasp.net/)
 
 ---
 
@@ -111,3 +140,4 @@ _De practicante a desarrolladora full stack en la misma institución._
 ## 📫 Contacto
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yeyerojas1308@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yeseniaq-779698201)
+[![Portafolio](https://img.shields.io/badge/Portafolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](http://portafolio-yesenia.runasp.net/)
